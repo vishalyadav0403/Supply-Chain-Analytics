@@ -108,7 +108,6 @@ Supply-Chain-Analytics/
 │   └── delivery_delay_analysis.ipynb
 │
 ├── README.md
-└── requirements.txt
 ```
 
 ---
